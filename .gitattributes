@@ -1,0 +1,3 @@
+*.manifest    text      eol=crlf
+
+*.md                    eol=crlf
